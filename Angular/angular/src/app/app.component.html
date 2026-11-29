@@ -1,0 +1,16 @@
+<div class="container">
+  <h2>{{ displayMessage }}</h2>
+
+  <div class="form-group">
+    <label for="messageInput">Message to Display:</label>
+    <input 
+       id="messageInput"
+       type="text"
+       [(ngModel)]="message"
+    />
+
+    <button (click)="updateMessage()">
+      Display Message
+    </button>
+  </div>
+</div>
